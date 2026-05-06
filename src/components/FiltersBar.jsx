@@ -12,10 +12,15 @@ function FiltersBar({ periods = ['7D', '30D', '90D'] }) {
   const setLearningMode = useUiStore((state) => state.setLearningMode);
   const resetFilters = useUiStore((state) => state.resetFilters);
 
+  const hasActiveFilters = role !== 'All Roles' || program !== 'All Programs' || learningMode !== 'All Modes';
+
   return (
     <Row className="g-2 mb-4 filters-wrap">
       <Col md={6} lg={3}>
-        <Form.Label className="filter-label">Period</Form.Label>
+        <Form.Label className="filter-label">
+          Period
+          {period !== periods[0] && <span className="filter-active-dot">●</span>}
+        </Form.Label>
         <Form.Select value={period} onChange={(e) => setPeriod(e.target.value)}>
           {periods.map((item) => (
             <option key={item} value={item}>
@@ -25,7 +30,10 @@ function FiltersBar({ periods = ['7D', '30D', '90D'] }) {
         </Form.Select>
       </Col>
       <Col md={6} lg={3}>
-        <Form.Label className="filter-label">Role</Form.Label>
+        <Form.Label className="filter-label">
+          Role
+          {role !== 'All Roles' && <span className="filter-active-dot">●</span>}
+        </Form.Label>
         <Form.Select value={role} onChange={(e) => setRole(e.target.value)}>
           <option>All Roles</option>
           <option>Students</option>
@@ -34,7 +42,10 @@ function FiltersBar({ periods = ['7D', '30D', '90D'] }) {
         </Form.Select>
       </Col>
       <Col md={6} lg={3}>
-        <Form.Label className="filter-label">Program</Form.Label>
+        <Form.Label className="filter-label">
+          Program
+          {program !== 'All Programs' && <span className="filter-active-dot">●</span>}
+        </Form.Label>
         <Form.Select value={program} onChange={(e) => setProgram(e.target.value)}>
           <option>All Programs</option>
           <option>Web Dev</option>
@@ -44,7 +55,10 @@ function FiltersBar({ periods = ['7D', '30D', '90D'] }) {
         </Form.Select>
       </Col>
       <Col md={6} lg={3}>
-        <Form.Label className="filter-label">Learning Mode</Form.Label>
+        <Form.Label className="filter-label">
+          Learning Mode
+          {learningMode !== 'All Modes' && <span className="filter-active-dot">●</span>}
+        </Form.Label>
         <Form.Select
           value={learningMode}
           onChange={(e) => setLearningMode(e.target.value)}
@@ -56,8 +70,13 @@ function FiltersBar({ periods = ['7D', '30D', '90D'] }) {
         </Form.Select>
       </Col>
       <Col xs={12} className="d-flex justify-content-end pt-1">
-        <Button variant="outline-secondary" size="sm" onClick={resetFilters}>
-          Reset Filters
+        <Button 
+          variant={hasActiveFilters ? "primary" : "outline-secondary"} 
+          size="sm" 
+          onClick={resetFilters}
+          className={hasActiveFilters ? "reset-active" : ""}
+        >
+          {hasActiveFilters ? 'Reset Active Filters' : 'Reset Filters'}
         </Button>
       </Col>
     </Row>

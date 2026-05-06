@@ -143,6 +143,29 @@ body {
   margin-bottom: 0.25rem;
   text-transform: uppercase;
   letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.filter-active-dot {
+  color: var(--brand);
+  font-size: 0.7rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.reset-active {
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
+  border: none;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
 }
 
 .form-select,
@@ -150,12 +173,26 @@ body {
   border-color: var(--line-soft);
   border-radius: 10px;
   font-size: 0.92rem;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+.form-select:hover,
+.form-control:hover {
+  border-color: #b8d4ff;
 }
 
 .form-select:focus,
 .form-control:focus {
   border-color: #8fc0ff;
   box-shadow: 0 0 0 0.24rem rgba(15, 123, 255, 0.16);
+  background-color: #fff;
+}
+
+.trend-icon {
+  font-size: 1.1em;
+  font-weight: 700;
+  line-height: 1;
 }
 
 .kpi-card,
@@ -169,7 +206,8 @@ body {
 }
 
 .kpi-card:hover,
-.panel-card:hover {
+.panel-card:hover,
+.chart-card:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-hover) !important;
 }
@@ -209,6 +247,19 @@ body {
 
 .data-table tbody td {
   font-size: 0.9rem;
+  transition: background-color 0.15s ease;
+}
+
+.data-table tbody tr:hover td {
+  background-color: #f8fbff;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  letter-spacing: 0.2px;
 }
 
 .heatmap-table td,

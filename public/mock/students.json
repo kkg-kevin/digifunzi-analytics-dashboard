@@ -17,10 +17,10 @@
       { "month": "Aug", "students": 2480 }
     ],
     "studentsPerProgram": [
-      { "program": "Web Dev", "students": 780 },
-      { "program": "Data Science", "students": 640 },
-      { "program": "UX Design", "students": 510 },
-      { "program": "Marketing", "students": 550 }
+      { "program": "Level 1: Code Foundations", "students": 780 },
+      { "program": "Level 2: Game Creators", "students": 640 },
+      { "program": "Level 3: Robotics with Quarky", "students": 510 },
+      { "program": "Level 4: AI Explorers – Smart Machines Lab", "students": 550 }
     ]
   },
   "engagementTab": {

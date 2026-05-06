@@ -1,4 +1,15 @@
-import { Card, Table } from 'react-bootstrap';
+import { Badge, Card, Table } from 'react-bootstrap';
+
+function getStatusBadgeVariant(status) {
+  const statusMap = {
+    'Active': 'success',
+    'Inactive': 'secondary',
+    'Resolved': 'success',
+    'In Progress': 'warning',
+    'Low Activity': 'danger',
+  };
+  return statusMap[status] || 'light';
+}
 
 function DataTableCard({ title, columns, rows }) {
   return (
@@ -16,9 +27,21 @@ function DataTableCard({ title, columns, rows }) {
           <tbody>
             {rows.map((row) => (
               <tr key={row.id || row.name || JSON.stringify(row)}>
-                {columns.map((column) => (
-                  <td key={`${row.id || row.name}-${column.key}`}>{row[column.key]}</td>
-                ))}
+                {columns.map((column) => {
+                  const value = row[column.key];
+                  const isStatus = column.key === 'status';
+                  return (
+                    <td key={`${row.id || row.name}-${column.key}`}>
+                      {isStatus ? (
+                        <Badge bg={getStatusBadgeVariant(value)} className="status-badge">
+                          {value}
+                        </Badge>
+                      ) : (
+                        value
+                      )}
+                    </td>
+                  );
+                })}
               </tr>
             ))}
           </tbody>

@@ -13,10 +13,38 @@ export function fetchOverview() {
   return getWithDelay('mock/overview.json');
 }
 
-export function fetchEnrollmentTrend() {
-  return getWithDelay('mock/enrollment-trend.json');
-}
-
 export function fetchStudents() {
   return getWithDelay('mock/students.json');
+}
+
+export function fetchMentors() {
+  return getWithDelay('mock/mentors.json');
+}
+
+export function fetchParents() {
+  return getWithDelay('mock/parents.json');
+}
+
+export function fetchPrograms() {
+  return getWithDelay('mock/programs.json');
+}
+
+export function fetchEngagement() {
+  return getWithDelay('mock/engagement.json');
+}
+
+export function fetchRetention() {
+  return getWithDelay('mock/retention.json');
+}
+
+export function fetchQaOperations() {
+  return getWithDelay('mock/qa-operations.json');
+}
+
+export function fetchUsers() {
+  return getWithDelay('mock/users.json');
+}
+
+export function fetchInsights() {
+  return getWithDelay('mock/insights.json');
 }

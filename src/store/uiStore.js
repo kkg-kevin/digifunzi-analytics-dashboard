@@ -1,11 +1,17 @@
 import { create } from 'zustand';
 
+const defaultFilters = {
+  period: '30D',
+  role: 'All Roles',
+  program: 'All Programs',
+  learningMode: 'All Modes',
+};
+
 export const useUiStore = create((set) => ({
-  period: '6M',
-  chartType: 'line',
+  ...defaultFilters,
   setPeriod: (period) => set({ period }),
-  toggleChartType: () =>
-    set((state) => ({
-      chartType: state.chartType === 'line' ? 'bar' : 'line',
-    })),
+  setRole: (role) => set({ role }),
+  setProgram: (program) => set({ program }),
+  setLearningMode: (learningMode) => set({ learningMode }),
+  resetFilters: () => set(defaultFilters),
 }));

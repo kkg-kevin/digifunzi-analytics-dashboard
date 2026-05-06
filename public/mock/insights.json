@@ -1,0 +1,19 @@
+{
+  "alerts": [
+    { "id": 1, "severity": "High", "message": "Drop-off rate in Marketing rose to 17% this week." },
+    { "id": 2, "severity": "Medium", "message": "Mentor login activity below threshold in Week 2." },
+    { "id": 3, "severity": "High", "message": "Assignment failure rate increased in Data Science Module 3." },
+    { "id": 4, "severity": "Medium", "message": "Enrollment growth slowed for UX Design this month." }
+  ],
+  "trendHighlights": [
+    { "metric": "Completion Rate", "value": "79%", "direction": "up" },
+    { "metric": "Retry Rate", "value": "20%", "direction": "down" },
+    { "metric": "DAU", "value": "2,040", "direction": "up" }
+  ],
+  "recommendations": [
+    "Review high-dropoff lessons and simplify midpoint assessments.",
+    "Schedule mentor follow-up check-ins for low-activity cohorts.",
+    "Flag assignments above 30% retry rate for content redesign.",
+    "Launch targeted campaigns for programs with slowing enrollments."
+  ]
+}

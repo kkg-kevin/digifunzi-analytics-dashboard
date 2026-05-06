@@ -1,0 +1,46 @@
+{
+  "kpis": [
+    { "label": "Programs", "value": "4", "delta": "No change" },
+    { "label": "Avg Completion Rate", "value": "76%", "delta": "+2.3pp vs last month" },
+    { "label": "Avg Drop-off Rate", "value": "15%", "delta": "-1.0pp vs last month" },
+    { "label": "Enrollment Growth", "value": "5.8%", "delta": "+0.6pp vs last month" }
+  ],
+  "performanceTab": {
+    "enrollmentPerProgram": [
+      { "program": "Web Dev", "enrollments": 1880 },
+      { "program": "Data Science", "enrollments": 1440 },
+      { "program": "UX Design", "enrollments": 1120 },
+      { "program": "Marketing", "enrollments": 1200 }
+    ],
+    "completionVsDropoff": [
+      { "program": "Web Dev", "completion": 79, "dropoff": 13 },
+      { "program": "Data Science", "completion": 75, "dropoff": 16 },
+      { "program": "UX Design", "completion": 77, "dropoff": 14 },
+      { "program": "Marketing", "completion": 72, "dropoff": 17 }
+    ],
+    "funnel": [
+      { "stage": "Enrollment", "value": 5640 },
+      { "stage": "First Lesson", "value": 5110 },
+      { "stage": "Midpoint", "value": 4020 },
+      { "stage": "Completion", "value": 3450 }
+    ]
+  },
+  "contentTab": {
+    "lessonViews": [
+      { "lesson": "HTML Basics", "views": 4200 },
+      { "lesson": "Design Thinking", "views": 1600 },
+      { "lesson": "Regression Intro", "views": 2400 },
+      { "lesson": "SEO Fundamentals", "views": 1900 }
+    ],
+    "dropoffLessons": [
+      { "lesson": "Advanced SQL", "dropoff": 28 },
+      { "lesson": "React Routing", "dropoff": 24 },
+      { "lesson": "User Research", "dropoff": 21 }
+    ],
+    "assignmentDifficulty": [
+      { "assignment": "API Integration", "retryRate": 36 },
+      { "assignment": "Data Cleaning", "retryRate": 32 },
+      { "assignment": "Usability Audit", "retryRate": 29 }
+    ]
+  }
+}

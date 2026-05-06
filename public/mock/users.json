@@ -1,0 +1,14 @@
+{
+  "kpis": [
+    { "label": "Total Accounts", "value": "3,920", "delta": "+6.2% vs last month" },
+    { "label": "Active Accounts", "value": "2,740", "delta": "+4.8% vs last month" },
+    { "label": "Inactive (90D)", "value": "410", "delta": "-3.0% vs last month" },
+    { "label": "Profiles Updated", "value": "1,120", "delta": "+7.6% vs last month" }
+  ],
+  "users": [
+    { "id": 1, "name": "Amina Yusuf", "email": "amina@digifunzi.com", "phone": "+254 700 101 101", "role": "Student", "status": "Active", "lastLogin": "2026-05-05", "program": "Web Dev", "activity": "High", "performance": "82%" },
+    { "id": 2, "name": "Grace N.", "email": "grace@digifunzi.com", "phone": "+254 700 202 202", "role": "Mentor", "status": "Active", "lastLogin": "2026-05-05", "program": "Data Science", "activity": "Medium", "performance": "N/A" },
+    { "id": 3, "name": "Anne W.", "email": "anne@digifunzi.com", "phone": "+254 700 303 303", "role": "Parent", "status": "Active", "lastLogin": "2026-05-04", "program": "N/A", "activity": "Medium", "performance": "N/A" },
+    { "id": 4, "name": "Brian Oduor", "email": "brian@digifunzi.com", "phone": "+254 700 404 404", "role": "Student", "status": "Inactive", "lastLogin": "2026-01-22", "program": "UX Design", "activity": "Low", "performance": "61%" }
+  ]
+}

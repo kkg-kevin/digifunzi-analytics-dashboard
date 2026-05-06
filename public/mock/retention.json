@@ -1,0 +1,28 @@
+{
+  "kpis": [
+    { "label": "Week 1 Retention", "value": "82%", "delta": "+1.5pp vs last month" },
+    { "label": "Month 1 Retention", "value": "68%", "delta": "+2.0pp vs last month" },
+    { "label": "Month 3 Retention", "value": "52%", "delta": "+1.3pp vs last month" },
+    { "label": "Avg Time-to-Drop-off", "value": "41 days", "delta": "+4 days vs last month" }
+  ],
+  "cohortTable": [
+    { "id": 1, "cohort": "2026-01", "week1": "80%", "month1": "66%", "month3": "49%" },
+    { "id": 2, "cohort": "2026-02", "week1": "81%", "month1": "67%", "month3": "50%" },
+    { "id": 3, "cohort": "2026-03", "week1": "82%", "month1": "68%", "month3": "52%" },
+    { "id": 4, "cohort": "2026-04", "week1": "83%", "month1": "69%", "month3": "53%" }
+  ],
+  "retentionCurve": [
+    { "period": "Week 1", "retention": 82 },
+    { "period": "Week 2", "retention": 76 },
+    { "period": "Month 1", "retention": 68 },
+    { "period": "Month 2", "retention": 58 },
+    { "period": "Month 3", "retention": 52 }
+  ],
+  "dropoffTimeline": [
+    { "period": "Week 1", "dropoff": 18 },
+    { "period": "Week 2", "dropoff": 24 },
+    { "period": "Month 1", "dropoff": 32 },
+    { "period": "Month 2", "dropoff": 42 },
+    { "period": "Month 3", "dropoff": 48 }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "kpis": [
+    { "label": "QA Visits", "value": "420", "delta": "+8.2% vs last month" },
+    { "label": "Issues Reported", "value": "96", "delta": "-6.1% vs last month" },
+    { "label": "Issues Resolved", "value": "88", "delta": "+5.4% vs last month" },
+    { "label": "Avg Resolution Time", "value": "1.8 days", "delta": "-0.4 days vs last month" }
+  ],
+  "issuesTrend": [
+    { "week": "W1", "reported": 30, "resolved": 24 },
+    { "week": "W2", "reported": 26, "resolved": 25 },
+    { "week": "W3", "reported": 22, "resolved": 20 },
+    { "week": "W4", "reported": 18, "resolved": 19 }
+  ],
+  "resolutionTime": [
+    { "program": "Web Dev", "days": 1.7 },
+    { "program": "Data Science", "days": 2.1 },
+    { "program": "UX Design", "days": 1.6 },
+    { "program": "Marketing", "days": 1.8 }
+  ],
+  "issuesByProgram": [
+    { "program": "Web Dev", "issues": 34 },
+    { "program": "Data Science", "issues": 27 },
+    { "program": "UX Design", "issues": 19 },
+    { "program": "Marketing", "issues": 16 }
+  ],
+  "qaTable": [
+    { "id": 1, "issue": "Lesson video not loading", "program": "Web Dev", "mentor": "Grace N.", "status": "Resolved" },
+    { "id": 2, "issue": "Assignment timeout", "program": "Data Science", "mentor": "Victor M.", "status": "In Progress" },
+    { "id": 3, "issue": "Quiz scoring mismatch", "program": "UX Design", "mentor": "Cynthia K.", "status": "Resolved" },
+    { "id": 4, "issue": "Content typo", "program": "Marketing", "mentor": "Paul O.", "status": "Resolved" }
+  ]
+}

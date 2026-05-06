@@ -1,0 +1,41 @@
+{
+  "metrics": [
+    {
+      "label": "Active Students",
+      "value": "1,240",
+      "delta": "+8.4% vs last month"
+    },
+    {
+      "label": "Course Completion Rate",
+      "value": "78%",
+      "delta": "+3.1% vs last month"
+    },
+    {
+      "label": "Avg. Session Duration",
+      "value": "42 min",
+      "delta": "+5.7% vs last month"
+    }
+  ],
+  "courseCompletion": [
+    {
+      "course": "Web Dev",
+      "completed": 180,
+      "target": 200
+    },
+    {
+      "course": "Data Science",
+      "completed": 140,
+      "target": 170
+    },
+    {
+      "course": "UX Design",
+      "completed": 95,
+      "target": 120
+    },
+    {
+      "course": "Marketing",
+      "completed": 120,
+      "target": 140
+    }
+  ]
+}

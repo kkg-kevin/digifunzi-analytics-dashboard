@@ -1,0 +1,32 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Amina Yusuf",
+      "program": "Web Development",
+      "progress": 82,
+      "status": "On Track"
+    },
+    {
+      "id": 2,
+      "name": "Brian Oduor",
+      "program": "Data Science",
+      "progress": 67,
+      "status": "Needs Support"
+    },
+    {
+      "id": 3,
+      "name": "Chloe Kimani",
+      "program": "UX Design",
+      "progress": 91,
+      "status": "On Track"
+    },
+    {
+      "id": 4,
+      "name": "Daniel Otieno",
+      "program": "Digital Marketing",
+      "progress": 73,
+      "status": "On Track"
+    }
+  ]
+}

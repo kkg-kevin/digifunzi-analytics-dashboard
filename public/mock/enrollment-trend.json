@@ -1,0 +1,52 @@
+{
+  "months": [
+    {
+      "month": "Jan",
+      "enrolled": 220
+    },
+    {
+      "month": "Feb",
+      "enrolled": 260
+    },
+    {
+      "month": "Mar",
+      "enrolled": 250
+    },
+    {
+      "month": "Apr",
+      "enrolled": 280
+    },
+    {
+      "month": "May",
+      "enrolled": 300
+    },
+    {
+      "month": "Jun",
+      "enrolled": 330
+    },
+    {
+      "month": "Jul",
+      "enrolled": 350
+    },
+    {
+      "month": "Aug",
+      "enrolled": 370
+    },
+    {
+      "month": "Sep",
+      "enrolled": 360
+    },
+    {
+      "month": "Oct",
+      "enrolled": 390
+    },
+    {
+      "month": "Nov",
+      "enrolled": 410
+    },
+    {
+      "month": "Dec",
+      "enrolled": 430
+    }
+  ]
+}

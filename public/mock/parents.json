@@ -1,0 +1,30 @@
+{
+  "kpis": [
+    { "label": "Total Parent Accounts", "value": "700", "delta": "+4.6% vs last month" },
+    { "label": "Active Parents", "value": "510", "delta": "+5.2% vs last month" },
+    { "label": "Login Frequency", "value": "3.1 / week", "delta": "+0.4 vs last month" },
+    { "label": "Engagement Rate", "value": "73%", "delta": "+2.1pp vs last month" }
+  ],
+  "loginFrequency": [
+    { "week": "W1", "logins": 1120 },
+    { "week": "W2", "logins": 1180 },
+    { "week": "W3", "logins": 1240 },
+    { "week": "W4", "logins": 1290 }
+  ],
+  "engagementTrend": [
+    { "month": "Jan", "engagement": 61 },
+    { "month": "Feb", "engagement": 63 },
+    { "month": "Mar", "engagement": 65 },
+    { "month": "Apr", "engagement": 68 },
+    { "month": "May", "engagement": 70 },
+    { "month": "Jun", "engagement": 71 },
+    { "month": "Jul", "engagement": 72 },
+    { "month": "Aug", "engagement": 73 }
+  ],
+  "parentTable": [
+    { "id": 1, "name": "Anne W.", "linkedStudents": 2, "checkins": 14, "status": "Active" },
+    { "id": 2, "name": "John M.", "linkedStudents": 1, "checkins": 9, "status": "Active" },
+    { "id": 3, "name": "Lucy K.", "linkedStudents": 3, "checkins": 6, "status": "Low Activity" },
+    { "id": 4, "name": "Brian T.", "linkedStudents": 1, "checkins": 11, "status": "Active" }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "kpis": [
+    { "label": "FAQ Visits", "value": "420", "delta": "+8.2% vs last month" },
+    { "label": "Queries Submitted", "value": "96", "delta": "-6.1% vs last month" },
+    { "label": "Queries Answered", "value": "88", "delta": "+5.4% vs last month" },
+    { "label": "Avg Response Time", "value": "1.8 days", "delta": "-0.4 days vs last month" }
+  ],
+  "queryTrend": [
+    { "week": "W1", "submitted": 30, "answered": 24 },
+    { "week": "W2", "submitted": 26, "answered": 25 },
+    { "week": "W3", "submitted": 22, "answered": 20 },
+    { "week": "W4", "submitted": 18, "answered": 19 }
+  ],
+  "responseTimeByCategory": [
+    { "category": "Account Access", "days": 1.2 },
+    { "category": "Payments", "days": 2.1 },
+    { "category": "Lessons", "days": 1.6 },
+    { "category": "Technical Support", "days": 1.8 }
+  ],
+  "queriesByCategory": [
+    { "category": "Account Access", "queries": 34 },
+    { "category": "Payments", "queries": 27 },
+    { "category": "Lessons", "queries": 19 },
+    { "category": "Technical Support", "queries": 16 }
+  ],
+  "queryTable": [
+    { "id": 1, "query": "How do I reset my password?", "category": "Account Access", "owner": "Support Team", "status": "Answered" },
+    { "id": 2, "query": "Why is my payment not reflected?", "category": "Payments", "owner": "Finance Ops", "status": "In Progress" },
+    { "id": 3, "query": "Where can I find completed lessons?", "category": "Lessons", "owner": "Learning Ops", "status": "Answered" },
+    { "id": 4, "query": "The app is slow on login.", "category": "Technical Support", "owner": "Tech Ops", "status": "Open" }
+  ]
+}

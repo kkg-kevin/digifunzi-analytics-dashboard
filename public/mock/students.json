@@ -1,0 +1,69 @@
+{
+  "kpis": [
+    { "label": "Total Students", "value": "2,480", "delta": "+5.1% vs last month" },
+    { "label": "Daily Active Students", "value": "1,160", "delta": "+3.4% vs last month" },
+    { "label": "Assignment Completion Rate", "value": "76%", "delta": "+2.2% vs last month" },
+    { "label": "Assignment Incomplete Rate", "value": "24%", "delta": "-2.2% vs last month" }
+  ],
+  "overviewTab": {
+    "enrollmentTrend": [
+      { "month": "Jan", "students": 1800 },
+      { "month": "Feb", "students": 1880 },
+      { "month": "Mar", "students": 1960 },
+      { "month": "Apr", "students": 2080 },
+      { "month": "May", "students": 2200 },
+      { "month": "Jun", "students": 2330 },
+      { "month": "Jul", "students": 2420 },
+      { "month": "Aug", "students": 2480 }
+    ],
+    "studentsPerProgram": [
+      { "program": "Level 1: Code Foundations", "students": 780 },
+      { "program": "Level 2: Game Creators", "students": 640 },
+      { "program": "Level 3: Robotics with Quarky", "students": 510 },
+      { "program": "Level 4: AI Explorers – Smart Machines Lab", "students": 550 }
+    ]
+  },
+  "engagementTab": {
+    "activeStudents": [
+      { "day": "Mon", "active": 980 },
+      { "day": "Tue", "active": 1010 },
+      { "day": "Wed", "active": 995 },
+      { "day": "Thu", "active": 1040 },
+      { "day": "Fri", "active": 1080 },
+      { "day": "Sat", "active": 1120 },
+      { "day": "Sun", "active": 1160 }
+    ],
+    "sessionDuration": [
+      { "module": "Module 1", "minutes": 28 },
+      { "module": "Module 2", "minutes": 33 },
+      { "module": "Module 3", "minutes": 41 },
+      { "module": "Module 4", "minutes": 38 }
+    ],
+    "lessonViews": [
+      { "lesson": "HTML Basics", "views": 4200 },
+      { "lesson": "CSS Layout", "views": 3980 },
+      { "lesson": "React State", "views": 3650 },
+      { "lesson": "APIs", "views": 3400 }
+    ]
+  },
+  "performanceTab": {
+    "passRate": [
+      { "week": "W1", "rate": 70 },
+      { "week": "W2", "rate": 72 },
+      { "week": "W3", "rate": 74 },
+      { "week": "W4", "rate": 76 }
+    ],
+    "retryRate": [
+      { "week": "W1", "rate": 26 },
+      { "week": "W2", "rate": 24 },
+      { "week": "W3", "rate": 22 },
+      { "week": "W4", "rate": 20 }
+    ],
+    "scoreDistribution": [
+      { "range": "0-49", "students": 180 },
+      { "range": "50-69", "students": 640 },
+      { "range": "70-84", "students": 980 },
+      { "range": "85-100", "students": 680 }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "kpis": [
+    { "label": "Courses", "value": "4", "delta": "No change" },
+    { "label": "Course Health Score", "value": "82/100", "delta": "+4 pts vs last month" },
+    { "label": "Avg Completion Rate", "value": "76%", "delta": "+2.3pp vs last month" },
+    { "label": "Enrollment Growth", "value": "5.8%", "delta": "+0.6pp vs last month" }
+  ],
+  "performanceTab": {
+    "enrollmentPerCourse": [
+      { "course": "Code Foundations", "enrollments": 1880 },
+      { "course": "Game Creators", "enrollments": 1440 },
+      { "course": "Robotics with Quarky", "enrollments": 1120 },
+      { "course": "AI Explorers", "enrollments": 1200 }
+    ],
+    "completionVsDropoff": [
+      { "course": "Code Foundations", "completion": 79, "dropoff": 13 },
+      { "course": "Game Creators", "completion": 75, "dropoff": 16 },
+      { "course": "Robotics with Quarky", "completion": 77, "dropoff": 14 },
+      { "course": "AI Explorers", "completion": 72, "dropoff": 17 }
+    ],
+    "enrollmentProgress": [
+      { "stage": "Enrollment", "value": 5640, "rate": "100%" },
+      { "stage": "First Lesson", "value": 5110, "rate": "91%" },
+      { "stage": "Midpoint", "value": 4020, "rate": "71%" },
+      { "stage": "Completion", "value": 3450, "rate": "61%" }
+    ],
+    "courseTable": [
+      { "id": 1, "course": "Code Foundations", "enrollments": 1880, "completion": "79%", "dropoff": "13%", "lessonViews": "4,200", "retryRate": "22%", "health": "Strong" },
+      { "id": 2, "course": "Game Creators", "enrollments": 1440, "completion": "75%", "dropoff": "16%", "lessonViews": "3,650", "retryRate": "26%", "health": "Stable" },
+      { "id": 3, "course": "Robotics with Quarky", "enrollments": 1120, "completion": "77%", "dropoff": "14%", "lessonViews": "3,180", "retryRate": "24%", "health": "Strong" },
+      { "id": 4, "course": "AI Explorers", "enrollments": 1200, "completion": "72%", "dropoff": "17%", "lessonViews": "2,940", "retryRate": "31%", "health": "Needs Attention" }
+    ]
+  },
+  "contentTab": {
+    "lessonViews": [
+      { "lesson": "Scratch Motion Blocks", "views": 4200 },
+      { "lesson": "Game Logic Basics", "views": 3650 },
+      { "lesson": "Quarky Sensor Setup", "views": 3180 },
+      { "lesson": "AI Prompt Patterns", "views": 2940 }
+    ],
+    "atRiskLessons": [
+      { "lesson": "Robot Line Following", "risk": 28 },
+      { "lesson": "Enemy Collision Logic", "risk": 24 },
+      { "lesson": "AI Image Classification", "risk": 21 }
+    ],
+    "assignmentDifficulty": [
+      { "assignment": "Build a Maze Game", "retryRate": 36 },
+      { "assignment": "Program Quarky Sensors", "retryRate": 32 },
+      { "assignment": "Train a Simple AI Model", "retryRate": 29 }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap');
+
+:root {
+  --bg-main: #f2f6fb;
+  --bg-soft: #ffffffd6;
+  --text-main: #0b213f;
+  --text-muted: #5a6a85;
+  --line-soft: #d8e2f0;
+  --brand: #0f7bff;
+  --brand-deep: #0057c1;
+  --success: #0f9f5a;
+  --danger: #d64545;
+  --shadow-soft: 0 10px 26px rgba(15, 48, 92, 0.08);
+  --shadow-hover: 0 18px 30px rgba(15, 48, 92, 0.14);
+}
+
+body {
+  margin: 0;
+  color: var(--text-main);
+  font-family: 'Manrope', 'Trebuchet MS', sans-serif;
+  background:
+    radial-gradient(circle at 10% -20%, #d7ecff 0%, transparent 45%),
+    radial-gradient(circle at 92% 2%, #e5f8f1 0%, transparent 38%),
+    linear-gradient(180deg, #f8fbff 0%, var(--bg-main) 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  position: relative;
+}
+
+.app-navbar {
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(10px);
+}
+
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-title {
+  font-family: 'Sora', 'Verdana', sans-serif;
+  font-size: 1.06rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.brand-subtitle {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.app-nav {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.app-nav .nav-link {
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 0.38rem 0.82rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.app-nav .nav-link:hover {
+  color: var(--brand-deep);
+  background-color: #e8f2ff;
+}
+
+.app-shell .navbar .nav-link.active {
+  color: #fff;
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
+  box-shadow: 0 8px 18px rgba(15, 123, 255, 0.35);
+}
+
+.page-container {
+  animation: pageReveal 0.45s ease;
+}
+
+.page-hero {
+  border: 1px solid var(--line-soft);
+  background:
+    linear-gradient(120deg, rgba(15, 123, 255, 0.08) 0%, rgba(32, 201, 151, 0.08) 100%),
+    #fff;
+  border-radius: 16px;
+  padding: 1.05rem 1rem;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  margin: 0;
+  font-family: 'Sora', 'Verdana', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.2px;
+}
+
+.page-description {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.form-select,
+.form-control {
+  border-color: var(--line-soft);
+  border-radius: 10px;
+  font-size: 0.92rem;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+.form-select:hover,
+.form-control:hover {
+  border-color: #b8d4ff;
+}
+
+.form-select:focus,
+.form-control:focus {
+  border-color: #8fc0ff;
+  box-shadow: 0 0 0 0.24rem rgba(15, 123, 255, 0.16);
+  background-color: #fff;
+}
+
+.trend-icon {
+  font-size: 1.1em;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.kpi-card,
+.panel-card,
+.card.shadow-sm {
+  border: 1px solid var(--line-soft);
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff 0%, #fbfdff 100%);
+  box-shadow: var(--shadow-soft) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-card:hover,
+.panel-card:hover,
+.chart-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover) !important;
+}
+
+.kpi-label {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.2px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.kpi-value {
+  font-family: 'Sora', 'Verdana', sans-serif;
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+.panel-title {
+  font-size: 0.9rem;
+  color: var(--text-main);
+  font-weight: 700;
+  background: linear-gradient(180deg, #f8fbff 0%, #f3f8ff 100%);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.data-table thead th {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.25px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f7fbff;
+}
+
+.data-table tbody td {
+  font-size: 0.9rem;
+  transition: background-color 0.15s ease;
+}
+
+.data-table tbody tr:hover td {
+  background-color: #f8fbff;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  letter-spacing: 0.2px;
+}
+
+.heatmap-table td,
+.heatmap-table th {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.heat-cell {
+  background: linear-gradient(135deg, #2a8cff 0%, #0f5bc3 100%);
+  color: #fff;
+  border-radius: 0.4rem;
+  padding: 0.2rem 0.34rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.table {
+  --bs-table-bg: transparent;
+}
+
+.recharts-cartesian-axis-tick-value,
+.recharts-legend-item-text {
+  fill: #50617e;
+  font-size: 12px;
+}
+
+.recharts-default-tooltip {
+  border-radius: 10px !important;
+  border: 1px solid var(--line-soft) !important;
+  box-shadow: var(--shadow-soft);
+}
+
+.app-tabs .nav-link {
+  border-radius: 999px !important;
+  border: 1px solid var(--line-soft) !important;
+  color: var(--text-muted);
+  font-weight: 700;
+  margin-right: 0.35rem;
+}
+
+.app-tabs .nav-link.active {
+  border-color: #8fc0ff !important;
+  color: var(--brand-deep) !important;
+  background: #eef6ff !important;
+}
+
+.offcanvas {
+  border-left: 1px solid var(--line-soft);
+  background: linear-gradient(180deg, #ffffff 0%, #f9fcff 100%);
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 992px) {
+  .app-nav {
+    margin-top: 0.7rem;
+  }
+  .app-nav .nav-link {
+    font-size: 0.84rem;
+    padding: 0.32rem 0.7rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding-left: 0.8rem !important;
+    padding-right: 0.8rem !important;
+  }
+  .brand-subtitle {
+    display: none;
+  }
+  .page-title {
+    font-size: 1.04rem;
+  }
+  .page-description {
+    font-size: 0.84rem;
+  }
+}

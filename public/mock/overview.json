@@ -1,0 +1,51 @@
+{
+  "kpis": [
+    { "label": "Total Users", "value": "3,920", "delta": "+6.2% vs last month" },
+    { "label": "Active Users (30D)", "value": "2,740", "delta": "+4.8% vs last month" },
+    { "label": "Total Enrollments", "value": "5,640", "delta": "+7.1% vs last month" },
+    { "label": "Completion Rate", "value": "78%", "delta": "+2.4% vs last month" },
+    { "label": "Drop-off Rate", "value": "14%", "delta": "-1.2% vs last month" },
+    { "label": "Assignment Completion Rate", "value": "81%", "delta": "+3.5% vs last month" },
+    { "label": "Lesson Engagement Rate", "value": "73%", "delta": "+4.1% vs last month" },
+    { "label": "New Registrations (Monthly)", "value": "460", "delta": "+9.0% vs last month" },
+    { "label": "User Growth Rate", "value": "5.6%", "delta": "+0.7pp vs last month" }
+  ],
+  "growthTrend": [
+    { "month": "Jan", "registrations": 300, "userGrowth": 3.1, "enrollmentGrowth": 2.2 },
+    { "month": "Feb", "registrations": 315, "userGrowth": 3.4, "enrollmentGrowth": 2.8 },
+    { "month": "Mar", "registrations": 338, "userGrowth": 3.8, "enrollmentGrowth": 3.0 },
+    { "month": "Apr", "registrations": 360, "userGrowth": 4.2, "enrollmentGrowth": 3.9 },
+    { "month": "May", "registrations": 380, "userGrowth": 4.8, "enrollmentGrowth": 4.4 },
+    { "month": "Jun", "registrations": 402, "userGrowth": 5.3, "enrollmentGrowth": 4.9 },
+    { "month": "Jul", "registrations": 430, "userGrowth": 5.9, "enrollmentGrowth": 5.4 },
+    { "month": "Aug", "registrations": 460, "userGrowth": 6.3, "enrollmentGrowth": 5.8 }
+  ],
+  "userDistribution": [
+    { "name": "Students", "value": 2480 },
+    { "name": "Mentors", "value": 740 },
+    { "name": "Parents", "value": 700 }
+  ],
+  "genderDistribution": [
+    { "name": "Female", "value": 2140 },
+    { "name": "Male", "value": 1780 }
+  ],
+  "enrollmentAndOutcomes": [
+    { "month": "Jan", "enrollments": 510, "completionRate": 71, "dropoffRate": 18 },
+    { "month": "Feb", "enrollments": 540, "completionRate": 72, "dropoffRate": 17 },
+    { "month": "Mar", "enrollments": 560, "completionRate": 74, "dropoffRate": 16 },
+    { "month": "Apr", "enrollments": 600, "completionRate": 75, "dropoffRate": 16 },
+    { "month": "May", "enrollments": 620, "completionRate": 76, "dropoffRate": 15 },
+    { "month": "Jun", "enrollments": 650, "completionRate": 77, "dropoffRate": 15 },
+    { "month": "Jul", "enrollments": 680, "completionRate": 78, "dropoffRate": 14 },
+    { "month": "Aug", "enrollments": 700, "completionRate": 79, "dropoffRate": 13 }
+  ],
+  "insights": [
+    "Drop-off improved for three straight months.",
+    "Enrollment growth outpaced user growth by 0.4pp.",
+    "Mentor activity dipped in Week 2 of August."
+  ],
+  "periodComparison": {
+    "thisMonth": { "registrations": 460, "completionRate": 79 },
+    "lastMonth": { "registrations": 430, "completionRate": 78 }
+  }
+}

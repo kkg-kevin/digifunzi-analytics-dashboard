@@ -1,0 +1,31 @@
+{
+  "kpis": [
+    { "label": "DAU", "value": "2,040", "delta": "+4.3% vs last month" },
+    { "label": "WAU", "value": "2,830", "delta": "+3.6% vs last month" },
+    { "label": "Sessions per User", "value": "4.6", "delta": "+0.3 vs last month" },
+    { "label": "Avg Session Duration", "value": "39 min", "delta": "+2 min vs last month" }
+  ],
+  "dauWauTrend": [
+    { "week": "W1", "dau": 1860, "wau": 2640 },
+    { "week": "W2", "dau": 1910, "wau": 2700 },
+    { "week": "W3", "dau": 1980, "wau": 2760 },
+    { "week": "W4", "dau": 2040, "wau": 2830 }
+  ],
+  "roleComparison": [
+    { "role": "Students", "loginRate": 82 },
+    { "role": "Mentors", "loginRate": 81 },
+    { "role": "Parents", "loginRate": 73 }
+  ],
+  "sessionDuration": [
+    { "role": "Students", "minutes": 44 },
+    { "role": "Mentors", "minutes": 36 },
+    { "role": "Parents", "minutes": 22 }
+  ],
+  "heatmap": [
+    { "time": "06:00", "mon": 12, "tue": 14, "wed": 13, "thu": 16, "fri": 11, "sat": 8, "sun": 7 },
+    { "time": "09:00", "mon": 28, "tue": 31, "wed": 30, "thu": 29, "fri": 27, "sat": 19, "sun": 15 },
+    { "time": "12:00", "mon": 34, "tue": 36, "wed": 37, "thu": 39, "fri": 35, "sat": 22, "sun": 21 },
+    { "time": "15:00", "mon": 41, "tue": 43, "wed": 44, "thu": 45, "fri": 40, "sat": 28, "sun": 25 },
+    { "time": "18:00", "mon": 33, "tue": 35, "wed": 34, "thu": 36, "fri": 32, "sat": 24, "sun": 23 }
+  ]
+}

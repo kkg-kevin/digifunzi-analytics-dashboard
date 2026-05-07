@@ -1,0 +1,38 @@
+{
+  "kpis": [
+    { "label": "Total Mentors", "value": "740", "delta": "+2.4% vs last month" },
+    { "label": "Active Mentors", "value": "590", "delta": "+3.8% vs last month" },
+    { "label": "Login Rate (30D)", "value": "81%", "delta": "+2.0pp vs last month" }
+  ],
+  "mentorActivityTrend": [
+    { "month": "Jan", "sessions": 1200 },
+    { "month": "Feb", "sessions": 1280 },
+    { "month": "Mar", "sessions": 1310 },
+    { "month": "Apr", "sessions": 1360 },
+    { "month": "May", "sessions": 1410 },
+    { "month": "Jun", "sessions": 1470 },
+    { "month": "Jul", "sessions": 1510 },
+    { "month": "Aug", "sessions": 1570 }
+  ],
+  "studentsPerMentor": [
+    { "mentor": "Mentor A", "students": 42 },
+    { "mentor": "Mentor B", "students": 38 },
+    { "mentor": "Mentor C", "students": 35 },
+    { "mentor": "Mentor D", "students": 31 }
+  ],
+  "loginRate": [
+    { "period": "7D", "rate": 68 },
+    { "period": "30D", "rate": 81 },
+    { "period": "90D", "rate": 89 }
+  ],
+  "mentorTable": [
+    { "id": 1, "name": "Grace N.", "students": 42, "sessions": 96, "avgTime": "4.2 hrs/week" },
+    { "id": 2, "name": "Victor M.", "students": 38, "sessions": 89, "avgTime": "3.9 hrs/week" },
+    { "id": 3, "name": "Cynthia K.", "students": 35, "sessions": 84, "avgTime": "3.6 hrs/week" },
+    { "id": 4, "name": "Paul O.", "students": 31, "sessions": 78, "avgTime": "3.2 hrs/week" }
+  ],
+  "genderDistribution": [
+    { "name": "Female", "value": 410 },
+    { "name": "Male", "value": 330 }
+  ]
+}

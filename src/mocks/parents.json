@@ -1,0 +1,30 @@
+{
+  "title": "Parents",
+  "subtitle": "Parent account activation, progress checks, and communication behavior.",
+  "kpis": [
+    { "label": "Total Parent Accounts", "value": "5,740", "change": "+510" },
+    { "label": "Active Parents", "value": "3,960", "change": "69%", "tone": "success" },
+    { "label": "Login Frequency", "value": "3.8/mo", "change": "+0.6" },
+    { "label": "Progress Checks per Month", "value": "12,480", "change": "+14%" },
+    { "label": "Parent Engagement Rate", "value": "64%", "change": "+7 pts" },
+    { "label": "Communication Interaction Rate", "value": "48%", "change": "+5 pts" }
+  ],
+  "activity": [
+    { "month": "Jan", "value": 42 },
+    { "month": "Feb", "value": 49 },
+    { "month": "Mar", "value": 55 },
+    { "month": "Apr", "value": 61 },
+    { "month": "May", "value": 64 }
+  ],
+  "engagement": [
+    { "name": "Progress", "value": 12480 },
+    { "name": "Messages", "value": 7140 },
+    { "name": "Meetings", "value": 1840 },
+    { "name": "Alerts", "value": 3920 }
+  ],
+  "gender": [
+    { "name": "Female", "value": 58 },
+    { "name": "Male", "value": 41 },
+    { "name": "Other", "value": 1 }
+  ]
+}

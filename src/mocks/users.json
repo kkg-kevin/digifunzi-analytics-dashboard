@@ -1,0 +1,33 @@
+{
+  "title": "Users",
+  "subtitle": "Growth, activation, enrollments, and role mix across the platform.",
+  "kpis": [
+    { "label": "Total Users", "value": "18,420", "change": "+12.4%" },
+    { "label": "Active Users", "value": "13,870", "change": "+8.1%", "tone": "success" },
+    { "label": "Total Enrollments", "value": "21,560", "change": "+1,240" },
+    { "label": "New User Registrations", "value": "1,086", "change": "90 days" },
+    { "label": "User Growth Rate", "value": "14.8%", "change": "+2.6 pts", "tone": "success" },
+    { "label": "Active Users by Role", "value": "5 roles", "change": "balanced" }
+  ],
+  "growth": [
+    { "month": "Jan", "value": 12200 },
+    { "month": "Feb", "value": 13140 },
+    { "month": "Mar", "value": 14580 },
+    { "month": "Apr", "value": 15820 },
+    { "month": "May", "value": 18420 }
+  ],
+  "roles": [
+    { "name": "Students", "value": 10840 },
+    { "name": "Mentors", "value": 820 },
+    { "name": "Teachers", "value": 610 },
+    { "name": "Parents", "value": 5740 },
+    { "name": "Admins", "value": 410 }
+  ],
+  "activity": [
+    { "month": "Jan", "value": 64 },
+    { "month": "Feb", "value": 69 },
+    { "month": "Mar", "value": 73 },
+    { "month": "Apr", "value": 76 },
+    { "month": "May", "value": 81 }
+  ]
+}

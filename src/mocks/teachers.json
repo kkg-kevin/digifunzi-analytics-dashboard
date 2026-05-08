@@ -1,0 +1,30 @@
+{
+  "title": "Teachers",
+  "subtitle": "Teacher workload, attendance, sessions, and assignment review activity.",
+  "kpis": [
+    { "label": "Total Teachers", "value": "610", "change": "+21" },
+    { "label": "Active Teachers", "value": "548", "change": "90%", "tone": "success" },
+    { "label": "Login Rate", "value": "81%", "change": "+4 pts" },
+    { "label": "Sessions per Teacher", "value": "6.3", "change": "weekly" },
+    { "label": "Avg Time Spent", "value": "4.7h", "change": "daily" },
+    { "label": "Attendance Rate", "value": "88%", "change": "+3 pts" }
+  ],
+  "activity": [
+    { "month": "Jan", "value": 70 },
+    { "month": "Feb", "value": 74 },
+    { "month": "Mar", "value": 76 },
+    { "month": "Apr", "value": 79 },
+    { "month": "May", "value": 81 }
+  ],
+  "workload": [
+    { "name": "Classes", "value": 1240 },
+    { "name": "Students", "value": 10840 },
+    { "name": "Reviews", "value": 6420 },
+    { "name": "Attendance", "value": 88 }
+  ],
+  "engagement": [
+    { "name": "High", "value": 52 },
+    { "name": "Medium", "value": 34 },
+    { "name": "Low", "value": 14 }
+  ]
+}

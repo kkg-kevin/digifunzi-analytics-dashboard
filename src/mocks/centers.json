@@ -1,0 +1,85 @@
+{
+  "title": "Centers",
+  "subtitle": "Center capacity, QA operations, and performance comparisons.",
+  "kpis": [
+    { "label": "Total Centers", "value": "24", "change": "+3" },
+    { "label": "Total Students", "value": "10,840", "change": "+9.5%", "tone": "success" },
+    { "label": "Total Technical Mentors", "value": "820", "change": "13:1 ratio" },
+    { "label": "Total Teachers", "value": "610", "change": "active" },
+    { "label": "Total QA Visits", "value": "326", "change": "+18" },
+    { "label": "Avg Center Performance Score", "value": "82%", "change": "+4 pts", "tone": "success" }
+  ],
+  "ranking": [
+    { "name": "Nairobi Central", "value": 92 },
+    { "name": "Kisumu Lab", "value": 88 },
+    { "name": "Mombasa Hub", "value": 81 },
+    { "name": "Eldoret Center", "value": 76 },
+    { "name": "Nakuru Studio", "value": 71 }
+  ],
+  "centers": [
+    {
+      "id": "nairobi",
+      "name": "Nairobi Central",
+      "students": 2380,
+      "mentors": 168,
+      "teachers": 112,
+      "qaVisits": 72,
+      "score": "92%",
+      "branches": "CBD, Westlands, Kasarani",
+      "streams": "Web, Data, Robotics",
+      "schedule": "Mon-Sat, morning and afternoon cohorts",
+      "studentAnalytics": "89% active, 84% course completion",
+      "mentorAnalytics": "94% response rate, 26h grading turnaround",
+      "teacherAnalytics": "91% attendance, 7.2 sessions per week",
+      "qaAnalytics": "72 visits, 118 queries, 109 answered, 9h avg response, 92% resolution"
+    },
+    {
+      "id": "mombasa",
+      "name": "Mombasa Hub",
+      "students": 1760,
+      "mentors": 128,
+      "teachers": 83,
+      "qaVisits": 58,
+      "score": "81%",
+      "branches": "Nyali, Tudor",
+      "streams": "Digital Skills, Web",
+      "schedule": "Tue-Sat, blended cohorts",
+      "studentAnalytics": "78% active, 74% course completion",
+      "mentorAnalytics": "84% response rate, 34h grading turnaround",
+      "teacherAnalytics": "86% attendance, 5.8 sessions per week",
+      "qaAnalytics": "58 visits, 96 queries, 82 answered, 14h avg response, 85% resolution"
+    },
+    {
+      "id": "kisumu",
+      "name": "Kisumu Lab",
+      "students": 1490,
+      "mentors": 104,
+      "teachers": 76,
+      "qaVisits": 49,
+      "score": "88%",
+      "branches": "Milimani, Kondele",
+      "streams": "Data, Web",
+      "schedule": "Mon-Fri, evening clinics",
+      "studentAnalytics": "86% active, 80% course completion",
+      "mentorAnalytics": "91% response rate, 28h grading turnaround",
+      "teacherAnalytics": "89% attendance, 6.4 sessions per week",
+      "qaAnalytics": "49 visits, 75 queries, 70 answered, 11h avg response, 93% resolution"
+    },
+    {
+      "id": "eldoret",
+      "name": "Eldoret Center",
+      "students": 1210,
+      "mentors": 91,
+      "teachers": 64,
+      "qaVisits": 36,
+      "score": "76%",
+      "branches": "Town, Annex",
+      "streams": "Digital Skills, Robotics",
+      "schedule": "Wed-Sat, weekend labs",
+      "studentAnalytics": "72% active, 69% course completion",
+      "mentorAnalytics": "79% response rate, 39h grading turnaround",
+      "teacherAnalytics": "82% attendance, 4.9 sessions per week",
+      "qaAnalytics": "36 visits, 69 queries, 54 answered, 18h avg response, 78% resolution"
+    }
+  ]
+}

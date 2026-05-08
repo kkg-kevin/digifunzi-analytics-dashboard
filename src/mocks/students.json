@@ -1,0 +1,44 @@
+{
+  "title": "Students",
+  "subtitle": "Enrollment, engagement, assignment behavior, and performance bands.",
+  "kpis": [
+    { "label": "Total Students", "value": "10,840", "change": "+9.5%" },
+    { "label": "Active Students", "value": "8,920", "change": "82.3%", "tone": "success" },
+    { "label": "Assignment Completion Rate", "value": "78%", "change": "+5 pts" },
+    { "label": "Assignment Retry Rate", "value": "22%", "change": "-3 pts", "tone": "success" },
+    { "label": "Course Completion Rate", "value": "74%", "change": "+4 pts" },
+    { "label": "Drop-off Rate", "value": "11%", "change": "-2 pts", "tone": "success" }
+  ],
+  "enrollment": [
+    { "month": "Jan", "value": 7800 },
+    { "month": "Feb", "value": 8300 },
+    { "month": "Mar", "value": 9020 },
+    { "month": "Apr", "value": 9860 },
+    { "month": "May", "value": 10840 }
+  ],
+  "assignment": [
+    { "name": "Complete", "value": 78 },
+    { "name": "Retry", "value": 22 },
+    { "name": "Late", "value": 16 },
+    { "name": "Missing", "value": 9 }
+  ],
+  "performance": [
+    { "name": "Exceeding", "value": 18 },
+    { "name": "Meeting", "value": 46 },
+    { "name": "Approaching", "value": 25 },
+    { "name": "Below", "value": 11 }
+  ],
+  "gender": [
+    { "name": "Female", "value": 54 },
+    { "name": "Male", "value": 44 },
+    { "name": "Other", "value": 2 }
+  ],
+  "heatmap": [
+    { "day": "Mon", "value": 88 },
+    { "day": "Tue", "value": 76 },
+    { "day": "Wed", "value": 82 },
+    { "day": "Thu", "value": 69 },
+    { "day": "Fri", "value": 73 },
+    { "day": "Sat", "value": 61 }
+  ]
+}

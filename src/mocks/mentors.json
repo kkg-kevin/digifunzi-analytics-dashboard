@@ -1,0 +1,35 @@
+{
+  "title": "Technical Mentors",
+  "subtitle": "Mentor activity, workload balance, grading speed, and response quality.",
+  "kpis": [
+    { "label": "Total Mentors", "value": "820", "change": "+42" },
+    { "label": "Active Mentors", "value": "731", "change": "89%", "tone": "success" },
+    { "label": "Login Rate", "value": "84%", "change": "+6 pts" },
+    { "label": "Students per Mentor", "value": "13.2", "change": "healthy" },
+    { "label": "Avg Grading Turnaround Time", "value": "31h", "change": "-5h", "tone": "success" },
+    { "label": "Mentor Response Rate", "value": "88%", "change": "+3 pts" }
+  ],
+  "activity": [
+    { "month": "Jan", "value": 68 },
+    { "month": "Feb", "value": 73 },
+    { "month": "Mar", "value": 79 },
+    { "month": "Apr", "value": 82 },
+    { "month": "May", "value": 84 }
+  ],
+  "workload": [
+    { "name": "Nairobi", "value": 14 },
+    { "name": "Mombasa", "value": 13 },
+    { "name": "Kisumu", "value": 12 },
+    { "name": "Eldoret", "value": 15 }
+  ],
+  "gender": [
+    { "name": "Female", "value": 47 },
+    { "name": "Male", "value": 52 },
+    { "name": "Other", "value": 1 }
+  ],
+  "table": [
+    { "id": "m1", "name": "Amina Ochieng", "center": "Nairobi Central", "students": 16, "response": "94%", "turnaround": "22h" },
+    { "id": "m2", "name": "Brian Otieno", "center": "Kisumu Lab", "students": 13, "response": "91%", "turnaround": "27h" },
+    { "id": "m3", "name": "Njeri Wambui", "center": "Mombasa Hub", "students": 15, "response": "86%", "turnaround": "34h" }
+  ]
+}
